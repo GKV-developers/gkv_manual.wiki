@@ -59,8 +59,22 @@ pip install gkvfig      # gkvfig
 ![GKV_training_20250804_v05_p19.png](handson8th_images/GKV_training_20250804_v05_p19.png)
 ---
 ![GKV_training_20250804_v05_p20.png](handson8th_images/GKV_training_20250804_v05_p20.png)
+🖥️bashコマンド
+```bash
+cd gkvp-f0.65/run/
+make clean   		# ←省略可能
+make			# module load intelが済んでいるか確認
+```
+🖥️bashコマンド
+```bash
+./shoot 1 1
+```
 ---
 ![GKV_training_20250804_v05_p21.png](handson8th_images/GKV_training_20250804_v05_p21.png)
+🖥️bashコマンド
+```bash
+cd /data/(ユーザーID)/gkv_training/linear_test/
+```
 ---
 ![GKV_training_20250804_v05_p22.png](handson8th_images/GKV_training_20250804_v05_p22.png)
 ---
