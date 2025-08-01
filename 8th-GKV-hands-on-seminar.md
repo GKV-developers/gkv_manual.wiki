@@ -102,16 +102,57 @@ eng_total = data[:,1]
 plt.plot(t,eng_total,"+-")
 plt.show()
 ```
-
-
+📝Pythonスクリプト
+```Python
+#!/usr/bin/env python3
+import numpy as np
+import matplotlib.pyplot as plt
+data = np.loadtxt("./hst/gkvp.dsp.001")
+ky = data[:,1]
+gamma = data[:,3]
+plt.plot(ky,gamma,"+-")
+plt.show()
+```
 ---
 ![GKV_training_20250804_v05_p24.png](handson8th_images/GKV_training_20250804_v05_p24.png)
+📝Pythonスクリプト
+```Python
+#!/usr/bin/env python3
+import xarray as xr
+import matplotlib.pyplot as plt
+ds = xr.open_mfdataset("./phi/gkvp.phi.*.zarr", consolidated=False)
+zz = ds.zz[:]
+phi = ds.sel(ky=0.25, method="nearest").phi[-1,:,0]
+plt.plot(zz,phi.real,"+-")
+plt.plot(zz,phi.imag,".-")
+plt.show()
+```
 ---
 ![GKV_training_20250804_v05_p25.png](handson8th_images/GKV_training_20250804_v05_p25.png)
+🖥️bashコマンド
+```bash
+python -m gkvfig -d /data/(ユーザーID)/gkv_training/linear_test/ 
+```
+🖥️bashコマンド
+```bash
+cd /data/(ユーザーID)/gkv_training/linear_test/　# 出力ディレクトリに移動 
+python -m gkvfig -d ./
+```
 ---
 ![GKV_training_20250804_v05_p26.png](handson8th_images/GKV_training_20250804_v05_p26.png)
+🖥️bashコマンド
+```bash
+cd figpdf_年月日_時分秒/
+evince fig_stdout.pdf
+```
 ---
 ![GKV_training_20250804_v05_p27.png](handson8th_images/GKV_training_20250804_v05_p27.png)
+🖥️bashコマンド
+```bash
+cd /data/(ユーザーID)/gkv_training/linear_test/
+wget https://github.com/GKV-developers/diag_python/archive/refs/tags/f0.65_01.tar.gz -O diag_python-f0.65_01.tar.gz
+tar xzvf diag_python-f0.65_01.tar.gz
+```
 ---
 ![GKV_training_20250804_v05_p28.png](handson8th_images/GKV_training_20250804_v05_p28.png)
 ---
