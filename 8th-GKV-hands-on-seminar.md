@@ -353,6 +353,32 @@ plt.show()
 ![GKV_Python_20250804_v04_p19.png](handson8th_images/GKV_Python_20250804_v04_p19.png)
 📝Pythonスクリプト
 ```Python
+import numpy as np
+import scipy as sp
+import xarray as xr
+import matplotlib.pyplot as plt
+ds = xr.open_mfdataset("../linear_test/phi/gkvp.phi.001.zarr/")
+t = (ds.t).to_numpy()
+phi = (ds.phi[:,48,4,0]).to_numpy()
+
+def fit_func(param, t):
+    ampl, phase, omega_r, gamma = param
+    phi0 = ampl * np.exp(1j * phase)
+    return phi0 * np.exp(-1j * omega_r * t) * np.exp(gamma * t)
+def loss(param, t, phi):
+    return np.abs(phi - fit_func(param, t))
+param = [0.1, 0, -0.4, 0.1]  # Initial guess 
+optimize_result = sp.optimize.least_squares(loss, param, args=(t[150:]-t[150],phi[150:]))
+param = optimize_result.x
+print("Real frequency:", param[2], “, Growth rate:", param[3])
+fig = plt.figure(figsize=(6,2.5))
+ax = fig.add_subplot()
+ax.plot(t,phi.real,'+',label=r"Re[$\phi_\boldsymbol{k}$]")
+ax.plot(t,phi.imag,'x',label=r"Im[$\phi_\boldsymbol{k}$]")
+ax.plot(t,fit_func(param,t-t[150]).real,label="fit")
+ax.plot(t,fit_func(param,t-t[150]).imag,label="fit")
+ax.legend()
+plt.show()
 ```
 ***
 ![GKV_Python_20250804_v04_p20.png](handson8th_images/GKV_Python_20250804_v04_p20.png)
