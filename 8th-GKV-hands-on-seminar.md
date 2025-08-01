@@ -91,6 +91,19 @@ cd /data/(ユーザーID)/gkv_training/linear_test/
 ![GKV_training_20250804_v05_p22.png](handson8th_images/GKV_training_20250804_v05_p22.png)
 ---
 ![GKV_training_20250804_v05_p23.png](handson8th_images/GKV_training_20250804_v05_p23.png)
+📝Pythonスクリプト
+```Python
+#!/usr/bin/env python3
+import numpy as np
+import matplotlib.pyplot as plt
+data = np.loadtxt("./hst/gkvp.eng.001")
+t = data[:,0]
+eng_total = data[:,1]
+plt.plot(t,eng_total,"+-")
+plt.show()
+```
+
+
 ---
 ![GKV_training_20250804_v05_p24.png](handson8th_images/GKV_training_20250804_v05_p24.png)
 ---
