@@ -19,10 +19,19 @@
 ![GKV_training_20250804_v05_p06.png](handson8th_images/GKV_training_20250804_v05_p06.png)
 ---
 ![GKV_training_20250804_v05_p07.png](handson8th_images/GKV_training_20250804_v05_p07.png)
+🖥️bashコマンド
 ```bash
 mkdir ~/myvenv/                     # ~/myvenv/にvenv仮想環境をまとめて入れておくことにする。
 python3.12 -m venv ~/myvenv/env01   # プリインストールされているPython3.12をベースに仮想環境名env01を作成
 source ~/myvenv/env01/bin/activate  # env01を有効化
+```
+🖥️bashコマンド
+```bash
+python -m pip install --upgrade pip # 最初にパッケージマネージャ pip 自身のアップグレード
+
+pip install jupyterlab xarray dask zarr f90nml numba pyevtk pyvista pydmd # diag_python用
+pip install bzx         # BZX
+pip install gkvfig      # gkvfig
 ```
 ---
 ![GKV_training_20250804_v05_p08.png](handson8th_images/GKV_training_20250804_v05_p08.png)
