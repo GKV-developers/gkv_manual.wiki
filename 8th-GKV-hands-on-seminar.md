@@ -180,6 +180,8 @@ ln -s /data/(ユーザーID)/ ~/data
 ![GKV_training_20250804_v05_p35.png](handson8th_images/GKV_training_20250804_v05_p35.png)
 ***
 
+※Markdown版ではAppendixの掲載は省略した。PDF版フルドキュメント [GKV_training_20250804_v05.pdf](https://github.com/user-attachments/files/21541823/GKV_training_20250804_v05.pdf) を参照。
+
 
 
 ## 第2部 ポスト処理・可視化向けPython体験実習（Markdown版） 
@@ -389,34 +391,5 @@ plt.show()
 ***
 ![GKV_Python_20250804_v04_p23.png](handson8th_images/GKV_Python_20250804_v04_p23.png)
 ***
-![GKV_Python_20250804_v04_p24.png](handson8th_images/GKV_Python_20250804_v04_p24.png)
-***
-![GKV_Python_20250804_v04_p25.png](handson8th_images/GKV_Python_20250804_v04_p25.png)
-***
-![GKV_Python_20250804_v04_p26.png](handson8th_images/GKV_Python_20250804_v04_p26.png)
-***
-![GKV_Python_20250804_v04_p27.png](handson8th_images/GKV_Python_20250804_v04_p27.png)
-***
-![GKV_Python_20250804_v04_p28.png](handson8th_images/GKV_Python_20250804_v04_p28.png)
-***
-![GKV_Python_20250804_v04_p29.png](handson8th_images/GKV_Python_20250804_v04_p29.png)
-***
-![GKV_Python_20250804_v04_p30.png](handson8th_images/GKV_Python_20250804_v04_p30.png)
-***
-![GKV_Python_20250804_v04_p31.png](handson8th_images/GKV_Python_20250804_v04_p31.png)
-***
-![GKV_Python_20250804_v04_p32.png](handson8th_images/GKV_Python_20250804_v04_p32.png)
-***
-![GKV_Python_20250804_v04_p33.png](handson8th_images/GKV_Python_20250804_v04_p33.png)
-***
-![GKV_Python_20250804_v04_p34.png](handson8th_images/GKV_Python_20250804_v04_p34.png)
-***
-![GKV_Python_20250804_v04_p35.png](handson8th_images/GKV_Python_20250804_v04_p35.png)
-***
-![GKV_Python_20250804_v04_p36.png](handson8th_images/GKV_Python_20250804_v04_p36.png)
-***
-![GKV_Python_20250804_v04_p37.png](handson8th_images/GKV_Python_20250804_v04_p37.png)
-***
-![GKV_Python_20250804_v04_p38.png](handson8th_images/GKV_Python_20250804_v04_p38.png)
-***
-![GKV_Python_20250804_v04_p39.png](handson8th_images/GKV_Python_20250804_v04_p39.png)***
+
+※Markdown版ではAppendixの掲載は省略した。PDF版フルドキュメント [GKV_Python_20250804_v04.pdf](https://github.com/user-attachments/files/21541825/GKV_Python_20250804_v04.pdf) を参照。
