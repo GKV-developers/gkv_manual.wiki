@@ -4,10 +4,16 @@
 - [GKV_training_20250804_v05.pdf](https://github.com/user-attachments/files/21541823/GKV_training_20250804_v05.pdf)
 - [GKV_Python_20250804_v04.pdf](https://github.com/user-attachments/files/21541825/GKV_Python_20250804_v04.pdf)
 
+以下では、ハンズオン実習に際しPDFではコマンドやスクリプトのコピー＆ペーストに難があったため、該当部分を抜き出したMarkdownを示す。
 ## 第1部 GKVハンズオントレーニング（Markdown版）
 
 ![GKV_training_20250804_v05_p01](https://github.com/user-attachments/assets/94d079e7-7344-456d-8fa1-5fb39af2418d)
-
+🖥️
+```bash
+mkdir ~/myvenv/                     # ~/myvenv/にvenv仮想環境をまとめて入れておくことにする。
+python3.12 -m venv ~/myvenv/env01   # プリインストールされているPython3.12をベースに仮想環境名env01を作成
+source ~/myvenv/env01/bin/activate  # env01を有効化
+```
 ![GKV_training_20250804_v05_p02](https://github.com/user-attachments/assets/b8372a9a-dd14-4d6b-8f1f-bccbeb6b4d6b)
 ![GKV_training_20250804_v05_p03](https://github.com/user-attachments/assets/3161dc78-6e34-4ae7-93b0-d5193c518c1d)
 ![GKV_training_20250804_v05_p04](https://github.com/user-attachments/assets/10981c74-e1e3-411b-88af-a4222609a760)
