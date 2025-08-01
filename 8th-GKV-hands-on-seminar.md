@@ -35,6 +35,18 @@ pip install gkvfig      # gkvfig
 ```
 ---
 ![GKV_training_20250804_v05_p08.png](handson8th_images/GKV_training_20250804_v05_p08.png)
+🖥️bashコマンド
+```bash
+wget https://github.com/GKV-developers/gkvp/archive/refs/tags/f0.65.tar.gz -O gkvp-f0.65.tar.gz
+```
+🖥️bashコマンド
+```bash
+tar xzvf gkvp-f0.65.tar.gz
+```
+🖥️bashコマンド
+```bash
+module load intel/2025.1
+```
 ---
 ![GKV_training_20250804_v05_p09.png](handson8th_images/GKV_training_20250804_v05_p09.png)
 ---
