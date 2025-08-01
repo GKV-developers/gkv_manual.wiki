@@ -1,4 +1,4 @@
-#!/bin/bash
+!/bin/bash
 ![GKV_training_20250804_v05_p01.png](handson8th_images/GKV_training_20250804_v05_p01.png)
 ![GKV_training_20250804_v05_p02.png](handson8th_images/GKV_training_20250804_v05_p02.png)
 ![GKV_training_20250804_v05_p03.png](handson8th_images/GKV_training_20250804_v05_p03.png)
