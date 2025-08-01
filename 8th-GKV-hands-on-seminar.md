@@ -4,7 +4,7 @@
 - 第1部 GKVハンズオントレーニング [GKV_training_20250804_v05.pdf](https://github.com/user-attachments/files/21541823/GKV_training_20250804_v05.pdf)
 - 第2部 ポスト処理・可視化向けPython体験実習 [GKV_Python_20250804_v04.pdf](https://github.com/user-attachments/files/21541825/GKV_Python_20250804_v04.pdf)
     - Pythonの基礎
-    [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/smaeyama/lec_SOKENDAI_Simulation_Science/blob/main/fss2025/lec01_trajectory/lec01_trajectory.ipynb)
+    [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/GKV-developers/gkv_manual/wiki/handson8th_images/Appendix_A_python.ipynb)
 以下では、ハンズオン実習に際しPDFではコマンドやスクリプトのコピー＆ペーストに難があったため、該当部分を抜き出したMarkdownを示す。
 
 
