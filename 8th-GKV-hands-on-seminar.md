@@ -33,6 +33,7 @@ pip install jupyterlab xarray dask zarr f90nml numba pyevtk pyvista pydmd # diag
 pip install bzx         # BZX
 pip install gkvfig      # gkvfig
 ```
+
 ---
 ![GKV_training_20250804_v05_p08.png](handson8th_images/GKV_training_20250804_v05_p08.png)
 🖥️bashコマンド
@@ -47,6 +48,7 @@ tar xzvf gkvp-f0.65.tar.gz
 ```bash
 module load intel/2025.1
 ```
+
 ---
 ![GKV_training_20250804_v05_p09.png](handson8th_images/GKV_training_20250804_v05_p09.png)
 ---
