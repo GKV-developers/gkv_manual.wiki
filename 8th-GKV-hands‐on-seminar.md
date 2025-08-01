@@ -8,18 +8,25 @@
 ## 第1部 GKVハンズオントレーニング（Markdown版）
 
 ![GKV_training_20250804_v05_p01](https://github.com/user-attachments/assets/94d079e7-7344-456d-8fa1-5fb39af2418d)
+---
+![GKV_training_20250804_v05_p02](https://github.com/user-attachments/assets/b8372a9a-dd14-4d6b-8f1f-bccbeb6b4d6b)
+---
+![GKV_training_20250804_v05_p03](https://github.com/user-attachments/assets/3161dc78-6e34-4ae7-93b0-d5193c518c1d)
+---
+![GKV_training_20250804_v05_p04](https://github.com/user-attachments/assets/10981c74-e1e3-411b-88af-a4222609a760)
+---
+![GKV_training_20250804_v05_p05](https://github.com/user-attachments/assets/f39ba6a3-e1da-44d2-a0aa-9cf0ce3be2a5)
+---
+![GKV_training_20250804_v05_p06](https://github.com/user-attachments/assets/ca75e189-152a-4e7b-907b-7cfaead57eec)
+---
+![GKV_training_20250804_v05_p07](https://github.com/user-attachments/assets/bad932fe-daa7-450a-84e7-c67267874422)
 🖥️
 ```bash
 mkdir ~/myvenv/                     # ~/myvenv/にvenv仮想環境をまとめて入れておくことにする。
 python3.12 -m venv ~/myvenv/env01   # プリインストールされているPython3.12をベースに仮想環境名env01を作成
 source ~/myvenv/env01/bin/activate  # env01を有効化
 ```
-![GKV_training_20250804_v05_p02](https://github.com/user-attachments/assets/b8372a9a-dd14-4d6b-8f1f-bccbeb6b4d6b)
-![GKV_training_20250804_v05_p03](https://github.com/user-attachments/assets/3161dc78-6e34-4ae7-93b0-d5193c518c1d)
-![GKV_training_20250804_v05_p04](https://github.com/user-attachments/assets/10981c74-e1e3-411b-88af-a4222609a760)
-![GKV_training_20250804_v05_p05](https://github.com/user-attachments/assets/f39ba6a3-e1da-44d2-a0aa-9cf0ce3be2a5)
-![GKV_training_20250804_v05_p06](https://github.com/user-attachments/assets/ca75e189-152a-4e7b-907b-7cfaead57eec)
-![GKV_training_20250804_v05_p07](https://github.com/user-attachments/assets/bad932fe-daa7-450a-84e7-c67267874422)
+---
 ![GKV_training_20250804_v05_p08](https://github.com/user-attachments/assets/c5172330-cc7e-41b3-bd57-c7f59e7da9ee)
 ![GKV_training_20250804_v05_p09](https://github.com/user-attachments/assets/6db90c91-d53e-444b-a1c5-3cab45e667a6)
 ![GKV_training_20250804_v05_p10](https://github.com/user-attachments/assets/2d8ed3e7-199a-4fd4-af5f-6570d121365d)
