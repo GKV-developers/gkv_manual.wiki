@@ -1,10 +1,12 @@
 # 第8回GKV講習会 資料
 
 ## 配布資料
-- [GKV_training_20250804_v05.pdf](https://github.com/user-attachments/files/21541823/GKV_training_20250804_v05.pdf)
-- [GKV_Python_20250804_v04.pdf](https://github.com/user-attachments/files/21541825/GKV_Python_20250804_v04.pdf)
-
+- 第1部 GKVハンズオントレーニング [GKV_training_20250804_v05.pdf](https://github.com/user-attachments/files/21541823/GKV_training_20250804_v05.pdf)
+- 第2部 ポスト処理・可視化向けPython体験実習 [GKV_Python_20250804_v04.pdf](https://github.com/user-attachments/files/21541825/GKV_Python_20250804_v04.pdf)
+    - Pythonの基礎
 以下では、ハンズオン実習に際しPDFではコマンドやスクリプトのコピー＆ペーストに難があったため、該当部分を抜き出したMarkdownを示す。
+
+
 ## 第1部 GKVハンズオントレーニング（Markdown版） 
 ![GKV_training_20250804_v05_p01.png](handson8th_images/GKV_training_20250804_v05_p01.png)
 ***
@@ -180,6 +182,8 @@ ln -s /data/(ユーザーID)/ ~/data
 ![GKV_training_20250804_v05_p35.png](handson8th_images/GKV_training_20250804_v05_p35.png)  
 ※Markdown版ではAppendixの掲載は省略した。PDF版フルドキュメント [GKV_training_20250804_v05.pdf](https://github.com/user-attachments/files/21541823/GKV_training_20250804_v05.pdf) を参照。
 ***
+
+
 
 
 ## 第2部 ポスト処理・可視化向けPython体験実習（Markdown版） 
