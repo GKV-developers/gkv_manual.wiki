@@ -5,12 +5,11 @@
 - [GKV_Python_20250804_v04.pdf](https://github.com/user-attachments/files/21541825/GKV_Python_20250804_v04.pdf)
 
 以下では、ハンズオン実習に際しPDFではコマンドやスクリプトのコピー＆ペーストに難があったため、該当部分を抜き出したMarkdownを示す。
-## 第1部 GKVハンズオントレーニング（コマンド・スクリプト抽出版Markdown）
-GKV_training_20250804_v05.pdfより転載  
+## 第1部 GKVハンズオントレーニング（コマンド・スクリプト抽出版Markdown） 
 ![GKV_training_20250804_v05_p01.png](handson8th_images/GKV_training_20250804_v05_p01.png)
----
+***
 ![GKV_training_20250804_v05_p02.png](handson8th_images/GKV_training_20250804_v05_p02.png)
----
+***
 ![GKV_training_20250804_v05_p03.png](handson8th_images/GKV_training_20250804_v05_p03.png)
 ---
 ![GKV_training_20250804_v05_p04.png](handson8th_images/GKV_training_20250804_v05_p04.png)
@@ -180,3 +179,5 @@ ln -s /data/(ユーザーID)/ ~/data
 ---
 ![GKV_training_20250804_v05_p35.png](handson8th_images/GKV_training_20250804_v05_p35.png)
 ---
+
+***
