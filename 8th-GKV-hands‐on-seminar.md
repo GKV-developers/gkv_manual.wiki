@@ -6,7 +6,6 @@
 
 以下では、ハンズオン実習に際しPDFではコマンドやスクリプトのコピー＆ペーストに難があったため、該当部分を抜き出したMarkdownを示す。
 ## 第1部 GKVハンズオントレーニング（Markdown版）
-
 ![GKV_training_20250804_v05_p01](https://github.com/user-attachments/assets/94d079e7-7344-456d-8fa1-5fb39af2418d)
 ---
 ![GKV_training_20250804_v05_p02](https://github.com/user-attachments/assets/b8372a9a-dd14-4d6b-8f1f-bccbeb6b4d6b)
