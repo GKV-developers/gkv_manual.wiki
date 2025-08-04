@@ -242,7 +242,7 @@ ln -s /data/(ユーザーID)/ ~/data
 ```Python
 import numpy as np
 import matplotlib.pyplot as plt
-data = np.loadtxt("../linear_test/hst/gkvp.dsp.001")
+data = np.loadtxt("./hst/gkvp.dsp.001")
 kx = data[:,0]
 ky = data[:,1]
 omega = data[:,2]
@@ -271,7 +271,7 @@ plt.show()
 import numpy as np
 import matplotlib.pyplot as plt
 import matplotlib.colors as colors
-data = np.loadtxt("../linear_test/hst/gkvp.eng.001")
+data = np.loadtxt("./hst/gkvp.eng.001")
 t = data[:,0]
 eng_total = data[:,1]
 eng_ky = data[:,2:]
@@ -299,7 +299,7 @@ plt.show()
 import numpy as np
 import xarray as xr
 import matplotlib.pyplot as plt
-ds = xr.open_mfdataset("../linear_test/phi/gkvp.phi.001.zarr/", consolidated=False)
+ds = xr.open_mfdataset("./phi/gkvp.phi.001.zarr/", consolidated=False)
 t = (ds.t).to_numpy(); zz = (ds.zz).to_numpy()
 mx=0; my=4; iz=len(zz)//2
 phi = (ds.phi[:,:,my,mx]).to_numpy()
@@ -335,7 +335,7 @@ plt.close(fig)
 import numpy as np
 import matplotlib.pyplot as plt
 import matplotlib.colors as colors
-data = np.loadtxt("../linear_test/hst/gkvp.eng.001")
+data = np.loadtxt("./hst/gkvp.eng.001")
 t = data[:,0]
 eng_total = data[:,1]
 eng_ky = data[:,2:]
@@ -367,7 +367,7 @@ import numpy as np
 import scipy as sp
 import xarray as xr
 import matplotlib.pyplot as plt
-ds = xr.open_mfdataset("../linear_test/phi/gkvp.phi.001.zarr/")
+ds = xr.open_mfdataset("./phi/gkvp.phi.001.zarr/", consolidated=False)
 t = (ds.t).to_numpy()
 phi = (ds.phi[:,48,4,0]).to_numpy()
 
