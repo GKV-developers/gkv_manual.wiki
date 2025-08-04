@@ -299,7 +299,7 @@ plt.show()
 import numpy as np
 import xarray as xr
 import matplotlib.pyplot as plt
-ds = xr.open_mfdataset("../linear_test/phi/gkvp.phi.001.zarr/")
+ds = xr.open_mfdataset("../linear_test/phi/gkvp.phi.001.zarr/", consolidated=False)
 t = (ds.t).to_numpy(); zz = (ds.zz).to_numpy()
 mx=0; my=4; iz=len(zz)//2
 phi = (ds.phi[:,:,my,mx]).to_numpy()
