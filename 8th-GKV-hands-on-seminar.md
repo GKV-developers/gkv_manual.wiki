@@ -344,8 +344,8 @@ kymin = 0.05
 ky = kymin * np.arange(global_ny+1)
 #--- データの読み込みまではEx. 2と同様 ---#
 
-tsta=15.0    # ここから、
-tend=20.0    # ここまで時間平均
+tsta=15.0    # ここから、
+tend=20.0    # ここまで時間平均
 it_sta=np.abs(t[:]-tsta).argmin() # t[:]-tstaが最小となるインデックスを取得
 it_end=np.abs(t[:]-tend).argmin() 
 ave_eng_ky = np.average(eng_ky[it_sta:it_end,:], axis=0) # 時間軸axis=0上で平均
@@ -372,16 +372,16 @@ t = (ds.t).to_numpy()
 phi = (ds.phi[:,48,4,0]).to_numpy()
 
 def fit_func(param, t):
-    ampl, phase, omega_r, gamma = param
-    phi0 = ampl * np.exp(1j * phase)
-    return phi0 * np.exp(-1j * omega_r * t) * np.exp(gamma * t)
+    ampl, phase, omega_r, gamma = param
+    phi0 = ampl * np.exp(1j * phase)
+    return phi0 * np.exp(-1j * omega_r * t) * np.exp(gamma * t)
 def loss(param, t, phi):
-    return np.abs(phi - fit_func(param, t))
+    return np.abs(phi - fit_func(param, t))
 param = [0.1, 0, -0.4, 0.1]  # Initial guess 
 optimize_result = sp.optimize.least_squares(loss, param, args=(t[150:]-t[150],phi[150:]))
 param = optimize_result.x
-print("Real frequency:", param[2], “, Growth rate:", param[3])
-fig = plt.figure(figsize=(6,2.5))
+print("Real frequency:", param[2], ", Growth rate:", param[3])
+fig = plt.figure(figsize=(6,2.5))
 ax = fig.add_subplot()
 ax.plot(t,phi.real,'+',label=r"Re[$\phi_\boldsymbol{k}$]")
 ax.plot(t,phi.imag,'x',label=r"Im[$\phi_\boldsymbol{k}$]")
