@@ -319,8 +319,8 @@ for it in range(0,len(t),10):
     ax.set_xticks(np.linspace(-3*np.pi,3*np.pi,7))
     ax.set_xticklabels([r"$-3\pi$",r"$-2\pi$",r"$-\pi$",0,r"$\pi$",r"$2\pi$",r"$3\pi$"])
     ax.legend(bbox_to_anchor=(1,1),loc="upper right")
-filename="./png/animation_t{:08d}.png".format(it)
-fig.savefig(filename,dpi=150)
+    filename="./png/animation_t{:08d}.png".format(it)
+    fig.savefig(filename,dpi=150)
 fig.clear()
 plt.close(fig)
 ```
